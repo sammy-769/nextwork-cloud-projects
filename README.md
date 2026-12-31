@@ -19,7 +19,7 @@ Build and test a secure virtual network environment on AWS.
 | [Build a VPC](amazon-vpc/1-build-a-vpc/) | VPC, subnets, routing, and network isolation |
 | [VPC Traffic Flow and Security](amazon-vpc/2-vpc-traffic-flow-and-security/) | Route tables, security groups, and network ACLs |
 | [Create a Private Subnet](amazon-vpc/3-creating-a-private-subnet/) | Private subnet design and internet isolation |
-| [Launch VPC Resources](amazon-vpc/4-launching-vpc-resourses/) | EC2 placement, networking, and resource configuration |
+| [Launch VPC Resources](amazon-vpc/4-launching-vpc-resources/) | EC2 placement, networking, and resource configuration |
 | [Test VPC Connectivity](amazon-vpc/5-testing-vpc-connectivity/) | Connectivity testing and troubleshooting |
 | [VPC Peering](amazon-vpc/6-vpc-peering/) | Cross-VPC communication and peering routes |
 | [Monitor VPC Traffic with Flow Logs](amazon-vpc/7-vpc-monitoring-with-flow-logs/) | VPC Flow Logs and CloudWatch monitoring |
